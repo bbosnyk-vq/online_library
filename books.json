@@ -1,0 +1,154 @@
+[
+    {
+        "id": "1",
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 2.5
+    },
+    {
+        "id": "2",
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 912
+    },
+    {
+        "id": "4",
+        "title": "Steve Jobs",
+        "author": "Walter Isaacson",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 1500
+    },
+    {
+        "id": "5",
+        "title": "Murder on the Orient Express",
+        "author": "Agatha Christie",
+        "language": "English",
+        "isborrowed": true,
+        "file_size": 1.8
+    },
+    {
+        "id": "6",
+        "title": "The 7 Habits of Highly Effective People",
+        "author": "Stephen Covey",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 780
+    },
+    {
+        "id": "7",
+        "title": "1984",
+        "author": "George Orwell",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 1.2
+    },
+    {
+        "id": "8",
+        "title": "Becoming",
+        "author": "Michelle Obama",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 1140
+    },
+    {
+        "id": "9",
+        "title": "The Da Vinci Code",
+        "author": "Dan Brown",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 3.4
+    },
+    {
+        "id": "10",
+        "title": "Thinking, Fast and Slow",
+        "author": "Daniel Kahneman",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 1200
+    },
+    {
+        "id": "11",
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 1.1
+    },
+    {
+        "id": "12",
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 1260
+    },
+    {
+        "id": "13",
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 2.1
+    },
+    {
+        "id": "14",
+        "title": "The Godfather",
+        "author": "Mario Puzo",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 1080
+    },
+    {
+        "id": "15",
+        "title": "The Silent Patient",
+        "author": "Alex Michaelides",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 2.8
+    },
+    {
+        "id": "16",
+        "title": "Educated",
+        "author": "Tara Westover",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 720
+    },
+    {
+        "id": "17",
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "language": "English",
+        "isborrowed": false,
+        "file_size": 1.5
+    },
+    {
+        "id": "18",
+        "title": "Meditations",
+        "author": "Marcus Aurelius",
+        "language": "English",
+        "isborrowed": true,
+        "duration": 300
+    },
+    {
+        "id": "19",
+        "title": "The Shadow of the Wind",
+        "author": "Carlos Ruiz Zafón",
+        "language": "Spanish",
+        "isborrowed": false,
+        "file_size": 4.1
+    },
+    {
+        "id": "20",
+        "title": "Elon Musk",
+        "author": "Ashlee Vance",
+        "language": "English",
+        "isborrowed": false,
+        "duration": 800
+    }
+]

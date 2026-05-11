@@ -1,0 +1,26 @@
+[
+    {
+        "first_name": "Admin",
+        "last_name": "System",
+        "email": "admin@gmail.com",
+        "password": "admin1234!",
+        "role": "admin",
+        "borrowed_books": []
+    },
+    {
+        "first_name": "Bohdan",
+        "last_name": "Bosniuk",
+        "email": "bbosnyk@gmail.com",
+        "password": "boda12345*",
+        "role": "user",
+        "borrowed_books": []
+    },
+    {
+        "first_name": "Bohdan",
+        "last_name": "Bosniuk",
+        "email": "bohdan@gmail.com",
+        "password": "bohdan1234!",
+        "role": "user",
+        "borrowed_books": []
+    }
+]

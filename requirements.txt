@@ -1,0 +1,2 @@
+# Projekt nie wymaga zewnętrznych bibliotek (użyto wbudowanych modułów Python)
+# Wymagana wersja Python: >= 3.8
