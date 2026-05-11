@@ -1,14 +1,19 @@
-# System Biblioteczny
+# Library Management System
 
-## Krótki opis projektu
-Projekt to konsolowy system zarządzania biblioteką cyfrową, napisany w języku Python. Umożliwia on rejestrację i logowanie użytkowników, przeglądanie katalogu zasobów (E-booki oraz Audiobooki) oraz ich wypożyczanie i zwracanie. Projekt posiada również panel administratora pozwalający na dodawanie i usuwanie książek oraz przeglądanie listy użytkowników. 
+## Project Description
 
-System demonstruje zastosowanie paradygmatów programowania obiektowego (Abstrakcja, Hermetyzacja, Dziedziczenie, Polimorfizm) oraz zapis i odczyt danych z wykorzystaniem plików JSON.
+This project is a console-based digital library management system developed in Python. It allows users to register and log in, browse the resource catalog (E-books and Audiobooks), borrow and return items, and manage their accounts.
 
-## Instrukcja uruchomienia
+The project also includes an administrator panel that enables adding and removing books as well as viewing the list of registered users.
 
-1. Upewnij się, że masz zainstalowanego Pythona (wersja 3.7 lub nowsza).
-2. Sklonuj lub pobierz pliki projektu do jednego folderu.
-3. Zainstaluj wymagane biblioteki (jeśli istnieją w `requirements.txt`):
+The system demonstrates the implementation of core object-oriented programming principles, including Abstraction, Encapsulation, Inheritance, and Polymorphism. It also utilizes JSON files for data storage and retrieval.
+
+## Installation & Running the Project
+
+1. Make sure Python 3.7 or newer is installed on your system.
+2. Clone or download the project files into a single folder.
+3. Install the required dependencies (if listed in `requirements.txt`):
+
 ```bash
-   pip install -r requirements.txt
+pip install -r requirements.txt
+```
